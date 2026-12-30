@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Homlokra!</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Magyar kitalálós társasjáték: telefon a homlokra, a többiek magyaráznak.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFC400">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Homlokra!">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="home">
+  <header class="top">
+    <h1><span class="logo-card">Homlokra!</span><span class="eyes" aria-hidden="true"><i></i><i></i></span></h1>
+    <nav>
+      <button class="round" data-act="rules" aria-label="Játékszabályok">?</button>
+      <button class="round" data-act="settings" aria-label="Beállítások">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg>
+      </button>
+    </nav>
+  </header>
+  <div id="install"></div>
+  <section id="match" aria-label="Játékmód"></section>
+  <div class="find">
+    <input id="search" type="search" placeholder="Téma vagy szó keresése" aria-label="Téma vagy szó keresése" autocomplete="off" enterkeyhint="search">
+    <div id="chips" class="chips" role="group" aria-label="Szűrés csoportra"></div>
+  </div>
+  <main id="decks"></main>
+</div>
+
+<dialog id="sheet"><div id="sheetBody"></div></dialog>
+
+<div id="game" hidden>
+  <div id="stage">
+    <div class="bar">
+      <button id="pauseBtn" class="ghost" aria-label="Szünet">II</button>
+      <span id="hudInfo"></span>
+      <span id="timer" role="timer"></span>
+    </div>
+    <div id="wordBox"><div id="word" aria-live="assertive"></div></div>
+    <div id="foot"></div>
+    <div id="pausePanel" hidden>
+      <p>Szünet</p>
+      <button class="btn sun" data-act="resume">Folytatás</button>
+      <button class="btn line" data-act="quit">Kör befejezése</button>
+    </div>
+  </div>
+</div>
+<div id="toast" role="status"></div>
+<noscript>A játékhoz kapcsold be a JavaScriptet.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
